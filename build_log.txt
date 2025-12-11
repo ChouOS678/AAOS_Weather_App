@@ -1,0 +1,41 @@
+> Task :automotive:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :automotive:preBuild UP-TO-DATE
+> Task :automotive:preDebugBuild UP-TO-DATE
+> Task :automotive:checkDebugAarMetadata UP-TO-DATE
+> Task :automotive:generateDebugResValues UP-TO-DATE
+> Task :automotive:mapDebugSourceSetPaths UP-TO-DATE
+> Task :automotive:generateDebugResources UP-TO-DATE
+> Task :automotive:mergeDebugResources UP-TO-DATE
+> Task :automotive:packageDebugResources UP-TO-DATE
+> Task :automotive:parseDebugLocalResources UP-TO-DATE
+> Task :automotive:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :automotive:extractDeepLinksDebug UP-TO-DATE
+> Task :automotive:processDebugMainManifest UP-TO-DATE
+> Task :automotive:processDebugManifest UP-TO-DATE
+> Task :automotive:processDebugManifestForPackage UP-TO-DATE
+> Task :automotive:processDebugResources UP-TO-DATE
+
+> Task :automotive:compileDebugKotlin FAILED
+e: file:///D:/Users/git-repo/Java/AAOSWeatherApp/automotive/src/main/java/com/grokchou/aaosweatherapp/TravelSuggestionGenerator.kt:11:1 Syntax error: Expecting a top level declaration.
+14 actionable tasks: 1 executed, 13 up-to-date
+e: file:///D:/Users/git-repo/Java/AAOSWeatherApp/automotive/src/main/java/com/grokchou/aaosweatherapp/TravelSuggestionGenerator.kt:11:9 Syntax error: Expecting a top level declaration.
+e: file:///D:/Users/git-repo/Java/AAOSWeatherApp/automotive/src/main/java/com/grokchou/aaosweatherapp/TravelSuggestionGenerator.kt:11:12 Syntax error: Expecting a top level declaration.
+e: file:///D:/Users/git-repo/Java/AAOSWeatherApp/automotive/src/main/java/com/grokchou/aaosweatherapp/TravelSuggestionGenerator.kt:11:13 Syntax error: Expecting a top level declaration.
+e: file:///D:/Users/git-repo/Java/AAOSWeatherApp/automotive/src/main/java/com/grokchou/aaosweatherapp/TravelSuggestionGenerator.kt:11:21 Syntax error: Expecting a top level declaration.
+e: file:///D:/Users/git-repo/Java/AAOSWeatherApp/automotive/src/main/java/com/grokchou/aaosweatherapp/TravelSuggestionGenerator.kt:11:22 Syntax error: Expecting a top level declaration.
+e: file:///D:/Users/git-repo/Java/AAOSWeatherApp/automotive/src/main/java/com/grokchou/aaosweatherapp/TravelSuggestionGenerator.kt:11:36 Syntax error: imports are only allowed in the beginning of file.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':automotive:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 2s
